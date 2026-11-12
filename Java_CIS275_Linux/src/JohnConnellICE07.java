@@ -1,10 +1,10 @@
 import javax.swing.JOptionPane;
 
-public class JohnConnell_ICE07 {
+public class JohnConnellICE07 {
 
 	public static void main(String[] args) {
 		// Get the customer's name
-		String customerName = JOptionPane.showInputDialog("What is the customers name?");
+		String customerName = JOptionPane.showInputDialog("What is the customer's name?");
 
 		// Ask whether there is an initial deposit (0 = no, 1 = yes)
 		int answer = Integer.parseInt(JOptionPane.showInputDialog("Are they making an initial deposit?\n"
