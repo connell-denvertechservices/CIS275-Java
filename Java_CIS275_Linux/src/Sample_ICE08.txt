@@ -1,0 +1,5 @@
+Zachary Quinto; 92;
+Anna Kendrick; 84;
+Taylor Swift; 98;
+Ashley Frangipane; 76;
+Kanye West; 14
